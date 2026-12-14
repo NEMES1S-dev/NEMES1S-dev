@@ -21,6 +21,33 @@
 
 ---
 
+### 📊 Fiche technique officielle
+*(certifiée par personne, validée par NYX sous la contrainte)*
+
+| Stat | Valeur |
+|---|---|
+| 🎓 Diplôme | `404 Not Found` (perdu, voir interview) |
+| 🦖 Autodidacte depuis | l'époque des dinosaures (estimation basse) |
+| 🧠 Ego | introuvable, recherche toujours en cours |
+| 😴 Sommeil | `deprecated` |
+| 🐛 Bugs en production | 0. NYX les a tous mangés. |
+| 1️⃣ Le « 1 » de NEMES1S | tombe toutes les 12 secondes, se relève toujours |
+| ☕ Café | variable d'environnement critique |
+
+```console
+$ sudo make me humble
+[sudo] mot de passe pour némésis : ********
+Permission refusée. Tentative signalée à NYX.
+
+$ git commit -m "dernier fix, promis"
+NYX: Faut que t'arrêtes.
+
+$ whoami
+personne. (c'est voulu)
+```
+
+---
+
 ### 🔒 Ce qu'on forge dans l'ombre
 
 ```
@@ -132,5 +159,7 @@ Self-taught since before birth. NYX disagrees. NYX always disagrees.
 **— Némésis**
 
 <sub>NEMES1S — se prononce « Nemesis » · pronounced “Nemesis”.</sub>
+
+<sub>📜 Règles de contribution : toute pull request doit être approuvée par NYX. NYX n'approuve rien.</sub>
 
 </div>
