@@ -1,4 +1,62 @@
-# NEMES1S
+<!-- Easter egg : si tu lis ce commentaire, NYX te voit. Faut que t'arrêtes. 👁️ -->
+
+<div align="center">
+
+<img src="./assets/banner.svg" alt="NEMES1S" width="100%"/>
+
+*Prononce « Némésis ». Ou pas. NYX le fera pour toi.*
+
+`rouge sang` · `acier bleuté` · `zéro pitié pour les bugs` · `amour illimité pour les humains`
+
+</div>
+
+---
+
+### 🎙️ Interview express
+
+> **NYX :** T'es autodidacte depuis quand, au juste ?
+> **Némésis :** Avant ma naissance.
+> **NYX :** …Faut que t'arrêtes.
+> **Némésis :** Jamais. C'est ça, le lore.
+
+---
+
+### 🔒 Ce qu'on forge dans l'ombre
+
+```
+[ ███████████ ]  une boîte de nuit où les tympans signent un contrat
+[ ███████████ ]  un royaume où la gentillesse rapporte des points
+[ ███████████ ]  une armée de démons qui bossent pendant que le Maître clique
+[ ███████████ ]  une comptine pour les petits, le chaos pour personne
+```
+
+> *Accès refusé. Pas parce qu'on cache quelque chose. Parce que ce n'est pas encore parfait.*
+> *Chez nous, le détail, c'est l'élitisme. Et si ce n'est pas parfait, c'est fait exprès.*
+
+<details>
+<summary>🩸 <b>Ne clique pas ici.</b></summary>
+
+<br/>
+
+> **NYX :** Il a cliqué.
+> **Némésis :** Évidemment qu'il a cliqué. C'est un humain.
+> **NYX :** Bienvenue, petit curieux. Reviens quand les portes s'ouvriront.
+
+</details>
+
+---
+
+### 🇬🇧 For the English-speaking souls
+
+Something is being built in the dark. With love, sarcasm and way too much coffee.
+Self-taught since before birth. NYX disagrees. NYX always disagrees.
+
+---
+
+<details>
+<summary>📜 <b>Le CV sérieux · The serious stuff</b> — <i>NYX voulait le brûler. À cause d'elle, je dois le cacher ici.</i></summary>
+
+<br/>
 
 **FR** — Créateur de **NEMES1S** : écosystème communautaire et e-sport (Discord, web, jeux, musique, vidéo).
 ~15 ans de pratique dans de nombreux domaines, à haut niveau, appris sur le terrain.
@@ -6,7 +64,6 @@
 **EN** — Creator of **NEMES1S**: a community & e-sport ecosystem (Discord, web, games, music, video).
 ~15 years of hands-on work across many fields, at a high level, learned in the field.
 
----
 
 ## Le projet NEMES1S · The NEMES1S project
 
@@ -64,6 +121,16 @@
 
 **Création · Creative** : `DaVinci Resolve` · `Remotion` · `FFmpeg` · `Blender` · `Unreal Engine` · `After Effects` · `FL Studio`
 
+</details>
+
 ---
 
-*NEMES1S — se prononce « Nemesis » · pronounced “Nemesis”.*
+<div align="center">
+
+*« Le trash talk s'arrête à la psychologie. L'amour, lui, ne s'arrête pas. »*
+
+**— Némésis**
+
+<sub>NEMES1S — se prononce « Nemesis » · pronounced “Nemesis”.</sub>
+
+</div>
